@@ -30,7 +30,7 @@ public class Main {
         byte class1 = 23;
         byte class2 = 27;
         byte class3 = 30;
-        byte totalStudents = (byte)(class1 + class2 + class3);
+        byte totalStudents = (byte) (class1 + class2 + class3);
         short sheetsPaper = 480;
         short oneStudents = (short) (sheetsPaper / totalStudents);
         System.out.println("На каждого ученика рассчитано  по " + oneStudents + "листов бумаги");
@@ -38,7 +38,7 @@ public class Main {
         //Task 4
         byte speed = 16 / 2; //количество бутылок в минуту
         short minutes20 = (short) (20 * speed);
-        System.out.println( "За 20 минут машина произвела " + minutes20 + " штук бутылок");
+        System.out.println("За 20 минут машина произвела " + minutes20 + " штук бутылок");
 
         byte day = 24; // количество часов в сутки
         short workTime = (short) (day * 60);
@@ -46,13 +46,13 @@ public class Main {
         System.out.println("За сутки машина произвела " + totalBottles + " штук бутылок");
 
         byte workDays = 3;
-        short workTime2 = (short)(workDays * workTime);
-        int totalBottles2 = (int) (workTime2 *speed);
+        short workTime2 = (short) (workDays * workTime);
+        int totalBottles2 = (int) (workTime2 * speed);
         System.out.println("За 3 дня машина произвела " + totalBottles2 + " штук бутылок");
 
         byte month = 30;
-        int workTime3 = (int) (month * workTime);
-        int totalBottles3 = (int) (workTime3 *speed);
+        int workTime3 =  month * workTime;
+        int totalBottles3 =  workTime3 * speed;
         System.out.println("За месяц машина произвела " + totalBottles3 + " штук бутылок");
 
 
@@ -66,8 +66,8 @@ public class Main {
 
         //Task 6
         byte weightBanana = 80;
-        byte qtyBananana = 5;
-        short totalBanana = (short) (qtyBananana * weightBanana);
+        byte qtyBanana = 5;
+        short totalBanana = (short) (qtyBanana * weightBanana);
         byte weightMilk = 105;
         byte qtyMilk = 2;
         short totalMilk = (short) (weightMilk * qtyMilk);
@@ -80,7 +80,7 @@ public class Main {
         short weightGr = (short) (totalBanana + totalMilk + totaIceCream + totaEgg);
         System.out.println("Общий вес завтрака в граммах : " + weightGr + " грамм");
         int grPerKg = 1000;
-        float weightKg = weightGr/(float)grPerKg;
+        float weightKg = weightGr / (float) grPerKg;
         System.out.println("Общий вес завтрака в килограммах:  " + weightKg + " килограмм");
 
         //Task 7
@@ -99,29 +99,19 @@ public class Main {
         float annualSalaryMasha = currentSalaryMasha * year;
         float annualSalaryDenis = currentSalaryDenis * year;
         float annualSalaryChristina = currentSalaryChristina * year;
-
         float percentage = 10 / 100f;
         float newSalaryMasha = currentSalaryMasha + (currentSalaryMasha * percentage);
         float newSalaryDenis = currentSalaryDenis + (currentSalaryDenis * percentage);
         float newSalaryChristina = currentSalaryChristina + (currentSalaryChristina * percentage);
-
         float newAnnualSalaryMasha = newSalaryMasha * year;
         float newAnnualSalaryDenis = newSalaryDenis * year;
         float newAnnualSalaryChristina = newSalaryChristina * year;
-
         float salaryDifferenceMasha = newAnnualSalaryMasha - annualSalaryMasha;
-        System.out.println("Маша теперь получает " + newSalaryMasha + " рублей. Годовой доход вырос на " + salaryDifferenceMasha + " рублей" );
+        System.out.println("Маша теперь получает " + newSalaryMasha + " рублей. Годовой доход вырос на " + salaryDifferenceMasha + " рублей");
         float salaryDifferenceDenis = newAnnualSalaryDenis - annualSalaryDenis;
-        System.out.println("Денис теперь получает " + newSalaryDenis + " рублей. Годовой доход вырос на " + salaryDifferenceDenis + " рублей" );
+        System.out.println("Денис теперь получает " + newSalaryDenis + " рублей. Годовой доход вырос на " + salaryDifferenceDenis + " рублей");
         float salaryDifferenceChristina = annualSalaryDenis - annualSalaryChristina;
-        System.out.println("Кристина теперь получает " + newSalaryChristina + " рублей. Годовой доход вырос на " + salaryDifferenceChristina + " рублей" );
-
-
-
-
-
-
-
+        System.out.println("Кристина теперь получает " + newAnnualSalaryChristina + " рублей. Годовой доход вырос на " + salaryDifferenceChristina + " рублей");
 
 
     }
